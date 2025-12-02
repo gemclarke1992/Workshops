@@ -1,0 +1,22 @@
+* {margin: 0;
+padding: 0;
+border: 0;
+border-style:border-box;
+}
+
+body{background-color: crimson;}
+
+img{position: absolute; justify-content: center;}
+
+ Goose-title{
+  position: absolute;
+  bottom: 20px;
+  left: 50px;
+  color: aqua;
+}
+
+
+Goose-container{
+  position: relative;
+}
+
